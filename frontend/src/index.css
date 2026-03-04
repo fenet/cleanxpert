@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+
+:root {
+	--primary-color: #E2A9F1;
+	--secondary-color: #51ADE5;
+}
+
+body {
+	color: #000000;
+}
+
+/* Remap legacy hardcoded accents to new theme colors */
+[class*="text-[#0097b2]"],
+[class*="text-blue-600"] {
+	color: var(--primary-color) !important;
+}
+
+[class*="text-[#5be3e3]"],
+[class*="text-[#00b3c1]"],
+[class*="text-[#48c6ef]"] {
+	color: var(--secondary-color) !important;
+}
+
+[class*="bg-[#0097b2]"] {
+	background-color: var(--primary-color) !important;
+}
+
+[class*="bg-[#5be3e3]"],
+[class*="bg-[#48c9c9]"],
+[class*="bg-[#48c6ef]"],
+[class*="bg-[#00b3c1]"],
+[class*="bg-[#e6fbff]"] {
+	background-color: var(--secondary-color) !important;
+}
+
+[class*="border-[#0097b2]"],
+[class*="ring-[#0097b2]"] {
+	border-color: var(--primary-color) !important;
+	--tw-ring-color: var(--primary-color) !important;
+}
+
+[class*="border-[#5be3e3]"],
+[class*="border-[#00b3c1]"],
+[class*="ring-[#5be3e3]"] {
+	border-color: var(--secondary-color) !important;
+	--tw-ring-color: var(--secondary-color) !important;
+}
+
+[class*="from-[#5be3e3]"],
+[class*="from-[#48c6ef]"],
+[class*="from-[#3acfd5]"],
+[class*="from-[#facc15]"] {
+	--tw-gradient-from: var(--secondary-color) var(--tw-gradient-from-position) !important;
+}
+
+[class*="via-[#0097b2]"],
+[class*="via-[#48c9c9]"],
+[class*="via-[#f97316]"] {
+	--tw-gradient-via: var(--primary-color) var(--tw-gradient-via-position) !important;
+}
+
+[class*="to-[#0097b2]"],
+[class*="to-[#006994]"],
+[class*="to-[#3a7bd5]"],
+[class*="to-[#fb923c]"],
+[class*="to-[#00b3c1]"],
+[class*="to-[#48c6ef]"] {
+	--tw-gradient-to: var(--primary-color) var(--tw-gradient-to-position) !important;
+}
+
